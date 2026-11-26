@@ -21,14 +21,14 @@ making, and organizational processes
 
 ## Projects 
 
-•to be added...
+• https://github.com/LethaboKhalo?tab=repositories
 
 ## 🎓Education
 #### Prestige College 2010-2022
 
 National Senior Certificate
 #### Belgium Campus Itversity
-Bachelor of Computing (Data Science) 2023-2026(expected)
+Bachelor of Computing (Data Science) 2023-2026
 
 ## Certification
 • Introduction to Data Science- Cisco
@@ -43,7 +43,7 @@ Bachelor of Computing (Data Science) 2023-2026(expected)
 #### Data skills
 • Data Cleaning, Data Visualization, Statistical Analysis, ETL Processes
 #### Tools & Platforms
-• Power BI, Talend (ETL), MSSQL, MongoDB, Oracle, Visual studio, Git & GitHub , Excel
+• Power BI, MSSQL, Postgre, Visual studio,Dbeaver,Postman,AzureDevOps Git & GitHub , Excel
 #### Soft Skills: 
 • Collaboration, Reliable, Critical Thinking, Diligence, Resourceful, Continuous learning, Excellent communication,
 Continuous learning
