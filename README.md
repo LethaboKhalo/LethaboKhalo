@@ -14,12 +14,12 @@ I am passionate about turning data into actionable insights and continuously gro
 ### 💼Junior Data Engineer
 CCI South Africa | March 2026-Present
 
-#####(March – September)
+##### (March – September)
 • Participated in a structured Work Integrated Learning (WIL) program focused on data engineering practices.
 
 • Gained hands-on experience in developing and troubleshooting Python based data workflows such as data pipelines, ETL processes, and data transformation
 
-#####(October – Present)
+##### (October – Present)
 • Support the development of data-driven solutions for business needs.
 
 • Collaborates with teams to understand data requirements and improve data workflows
